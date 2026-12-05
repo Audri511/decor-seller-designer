@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Poppins:wght@600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    body {
+        background-color: #F8F6F4;
+        font-family: 'Plus Jakarta Sans', sans-serif;
+        line-height: 1.6;
+        color: #1F2937;
+    }
+
+    h1, h2, h3, h4, h5, h6,
+    .font-heading,
+    .hero-banner-text {
+        font-family: 'Poppins', sans-serif;
+        letter-spacing: -0.02em;
+    }
+
+    p, label, input, select, textarea, table, td, th, figcaption {
+        font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    p {
+        line-height: 1.6;
+    }
+
+    button[type="submit"],
+    .cta-button,
+    a.bg-primary,
+    button.bg-primary {
+        font-family: 'Poppins', sans-serif;
+        letter-spacing: -0.02em;
+    }
+}
+
+.bg-primary { background-color: #B5733A; }
+.text-primary { color: #B5733A; }
+.border-primary { border-color: #B5733A; }
+.active-link { background-color: rgba(181, 115, 58, 0.1); color: #B5733A; border-right: 4px solid #B5733A; }
